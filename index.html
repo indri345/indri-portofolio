@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Indri Larisma Nainggolan — Information Systems × Data Science</title>
+<title>Indri Larisma Nainggolan — Data & Business Analyst</title>
+<meta name="description" content="Portfolio of Indri Larisma Nainggolan — Information Systems graduate (Data Science). Data & Business Analyst working with SQL, Python, Power BI and Machine Learning.">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap');
 
@@ -162,12 +163,15 @@
 
   .hero-strip{
     margin-top:80px;border-top:1px solid var(--line);
-    display:grid;grid-template-columns:repeat(3,1fr);
+    display:grid;grid-template-columns:repeat(4,1fr);
   }
+  @media (max-width:900px){.hero-strip{grid-template-columns:repeat(2,1fr);}}
   @media (max-width:640px){.hero-strip{grid-template-columns:1fr;}}
   .hero-strip .item{padding:26px 28px 26px 0;border-right:1px solid var(--line);}
+  .hero-strip .item + .item{padding-left:28px;}
   .hero-strip .item:last-child{border-right:none;}
-  @media (max-width:640px){.hero-strip .item{border-right:none;border-bottom:1px solid var(--line);padding:20px 0;}
+  @media (max-width:900px){.hero-strip .item:nth-child(2){border-right:none;}.hero-strip .item:nth-child(3){padding-left:0;}}
+  @media (max-width:640px){.hero-strip .item, .hero-strip .item + .item{border-right:none;border-bottom:1px solid var(--line);padding:20px 0;}
     .hero-strip .item:last-child{border-bottom:none;}}
   .hero-strip .k{font-size:10.5px;letter-spacing:.14em;color:var(--muted);font-weight:600;margin-bottom:10px;text-transform:uppercase;}
   .hero-strip .v{font-size:16px;color:var(--text);font-weight:500;line-height:1.4;}
@@ -188,6 +192,7 @@
   .about-grid{display:grid;grid-template-columns:7fr 5fr;gap:70px;}
   @media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:50px;}}
   .about-grid p{font-size:18px;line-height:1.85;color:var(--text);max-width:560px;}
+  .about-text p + p{margin-top:22px;}
   .stat-list{display:flex;flex-direction:column;}
   .stat-row{
     display:flex;align-items:baseline;justify-content:space-between;
@@ -279,6 +284,7 @@
   .p-text{font-size:15.5px;line-height:1.75;color:var(--text);max-width:540px;}
   .p-list{list-style:none;display:flex;flex-direction:column;gap:10px;}
   .p-list li{font-size:15px;line-height:1.65;color:var(--text);padding-left:18px;position:relative;}
+  .p-list li strong{color:var(--ink);font-weight:600;}
   .p-list li::before{content:'';position:absolute;left:0;top:9px;width:6px;height:1px;background:var(--blue);}
   .project-tech{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 30px;}
   .tech-pill{font-size:12px;color:var(--muted);font-weight:500;background:var(--surface);border:1px solid var(--line);padding:7px 13px;}
@@ -402,19 +408,20 @@
 <!-- HERO -->
 <section class="hero">
   <div class="wrap">
-    <div class="hero-top-label reveal">Information Systems × Data Science</div>
+    <div class="hero-top-label reveal">Data &amp; Business Analyst · SQL · Python · Power BI · Machine Learning</div>
     <h1 class="hero-name reveal">Indri Larisma<span class="serif-last">Nainggolan</span></h1>
 
     <div class="hero-cols">
       <div>
         <p class="hero-tagline reveal"> Data, Technology, <span class="accent">& Problem Solving.</span></p>
         <p class="hero-sub reveal">
-  Information Systems graduate specializing in Data Science, with hands-on experience
-  in web development, data analysis, machine learning, dashboards, and database systems.
+  Information Systems graduate (S.Kom, Data Science) who builds Django &amp; PostgreSQL systems
+  powered by machine learning and NLP, and turns business data into Power BI dashboards.
+  Seeking a data analyst or data scientist role.
 </p>
        <div class="hero-ctas reveal">
           <a href="#projects" class="btn-primary">Explore Selected Work →</a>
-          <a href="./CV-INDRI_LARISMA_NAINGGOLAN.pdf" download class="btn-secondary">Download CV ↓</a>
+          <a href="./CV_Indri_Larisma_Nainggolan.pdf" download class="btn-secondary">Download CV ↓</a>
           <a href="#about" class="btn-secondary">About Me</a>
         </div>
       </div>
@@ -463,8 +470,12 @@
         <div class="v">North Cikarang, West Java</div>
       </div>
       <div class="item">
-        <div class="k">Specialization</div>
-        <div class="v">Data Science</div>
+        <div class="k">Target role</div>
+        <div class="v">Data Analyst · Data Scientist</div>
+      </div>
+      <div class="item">
+        <div class="k">Degree</div>
+        <div class="v">S.Kom, Information Systems (Data Science)</div>
       </div>
       <div class="item">
         <div class="k">GPA</div>
@@ -481,12 +492,18 @@
     <h2>Combining data-driven thinking with practical problem solving.</h2>
   </div>
   <div class="about-grid reveal">
-    <p>I am an Information Systems graduate (S.Kom) from President University specializing in Data Science, with a GPA of 3.76/4.00 and a 75% Jababeka Scholarship. I have experience developing machine learning-based predictive and recommendation systems, designing optimized database schemas, and transforming complex data into informative dashboards through Power BI and Looker Studio. My professional background spans procurement administration and data management at PT PLN Suku Cadang, as well as strategic business planning, product costing, and sales/order/backlog monitoring at PT Omron Manufacturing of Indonesia — experience that has strengthened my ability to connect technical solutions with real-world business needs.</p>
+    <div class="about-text">
+      <p>I am an Information Systems graduate (S.Kom) from President University with a Data Science specialization, a GPA of 3.76/4.00, and a 75% Jababeka Scholarship.</p>
+      <p>On the technical side, I build web systems with Django and PostgreSQL that put machine learning and NLP to work: Random Forest prediction, recommendation engines, sentiment analysis, and an LLM-powered chatbot. My capstone for PT Pegadaian (Persero) brought these together in one platform used to manage corporate culture programs.</p>
+      <p>On the business side, two internships taught me to turn raw data into decisions. At PT Omron Manufacturing of Indonesia I built Power BI dashboards that showed which products were most profitable and most loss-making, and why. At PT PLN Suku Cadang I digitized and maintained procurement data with a focus on accuracy and integrity.</p>
+      <p>I am looking for a data analyst or data scientist role where I can combine SQL, Python, and BI reporting with machine learning to solve real business problems.</p>
+    </div>
     <div class="stat-list">
-      <div class="stat-row"><span class="stat-num">3.76</span><span class="stat-label">GPA</span></div>
+      <div class="stat-row"><span class="stat-num">3.76</span><span class="stat-label">GPA / 4.00</span></div>
       <div class="stat-row"><span class="stat-num">75%</span><span class="stat-label">Jababeka Scholarship</span></div>
-      <div class="stat-row"><span class="stat-num">3+</span><span class="stat-label">Major Projects</span></div>
-      <div class="stat-row"><span class="stat-num">AWS</span><span class="stat-label">Certified</span></div>
+      <div class="stat-row"><span class="stat-num">2</span><span class="stat-label">Internships</span></div>
+      <div class="stat-row"><span class="stat-num">4</span><span class="stat-label">Major Projects</span></div>
+      <div class="stat-row"><span class="stat-num">85.4%</span><span class="stat-label">Sentiment model accuracy</span></div>
     </div>
   </div>
 </section>
@@ -503,17 +520,18 @@
     <div class="exp-body">
       <div>
         <div class="exp-company">President University</div>
-        <div class="exp-role">Bachelor of Science in Computing (S.Kom) — Information Systems</div>
-        <div class="exp-meta">September 2023 — August 2026</div>
-        <div class="exp-badge">Graduate · August 2026</div>
+        <div class="exp-role">Bachelor of Science in Computing (S.Kom) — Information Systems, Data Science specialization</div>
+        <div class="exp-meta">Cikarang, West Java · June 2023 — August 2026</div>
+        <div class="exp-badge">Graduated · August 2026</div>
       </div>
       <div>
         <ul class="exp-list">
-          <li>GPA 3.76 / 4.00, specializing in Data Science.</li>
-          <li>Awardee of the Jababeka Scholarship (75%).</li>
-          <li>Graduated in August 2026.</li>
+          <li>GPA 3.76 / 4.00 with a Data Science specialization.</li>
+          <li>Awardee of the Jababeka Scholarship (75% tuition).</li>
+          <li>Capstone: Digital Corporate Culture Management System for PT Pegadaian (Persero), defended at the final examination in August 2026 with all revisions completed.</li>
+          <li>Coursework projects in predictive analytics, recommendation systems, and mobile development (see Selected Work).</li>
         </ul>
-        <div class="tags"><span class="tag">Information Systems</span><span class="tag">Data Science</span></div>
+        <div class="tags"><span class="tag">Information Systems</span><span class="tag">Data Science</span><span class="tag">Machine Learning</span><span class="tag">Database Systems</span></div>
       </div>
     </div>
   </div>
@@ -548,11 +566,12 @@
       </div>
       <div>
         <ul class="exp-list">
-          <li>Built and managed two primary Power BI dashboards: one for monitoring product costing and profitability, another for tracking sales, orders, and monthly backlog.</li>
-          <li>Performed data calculations and validation in Excel, cross-checking figures against Power BI to ensure reporting accuracy and reliable performance metrics.</li>
-          <li>Developed interactive visualizations of production costs, sales performance, and profit margins to support strategic decision-making for the business planning team.</li>
+          <li>Built and maintained two Power BI dashboards: one for product costing and profitability, another for monthly sales, orders, and backlog.</li>
+          <li>The dashboards helped the business planning team and related departments identify the most loss-making and most profitable products and their causes, so production could act on them.</li>
+          <li>Developed interactive visualizations of production costs, sales performance, and profit margins to support strategic decision-making.</li>
+          <li>Validated calculations in Excel and cross-checked figures against Power BI to keep reporting accurate and metrics reliable.</li>
         </ul>
-        <div class="tags"><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Business Analytics</span></div>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Data Validation</span><span class="tag">Business Analytics</span><span class="tag">Profitability Analysis</span></div>
       </div>
     </div>
   </div>
@@ -567,9 +586,9 @@
       </div>
       <div>
         <ul class="exp-list">
-          <li>Digitized and archived over 100+ procurement contracts between PLNSC and vendors, ensuring a secure and organized digital database.</li>
-          <li>Verified document completeness and updated vendor transaction data in the system with high precision to maintain data integrity.</li>
-          <li>Monitored procurement processes by compiling routine reports and streamlining document flow through coordination with relevant PICs.</li>
+          <li>Digitized and archived 100+ procurement contracts between PLNSC and vendors into a secure, organized digital database.</li>
+          <li>Verified document completeness and updated vendor transaction data in the system to maintain data integrity.</li>
+          <li>Compiled routine procurement reports and streamlined document flow in coordination with the relevant PICs.</li>
           <li>Represented the team at Electricity Connect Exhibition 2025 to gain insights into power plant spare parts and strengthen supplier partnerships.</li>
         </ul>
         <div class="tags"><span class="tag">Procurement</span><span class="tag">Data Management</span><span class="tag">Document Control</span></div>
@@ -622,31 +641,35 @@
     </div>
     <div class="project-content">
       <div class="project-index">Project 01</div>
-      <div class="project-org">PT Pegadaian · Capstone · Dec 2025 – Aug 2026</div>
+      <div class="project-org">PT Pegadaian (Persero) · Capstone Project · Dec 2025 – Aug 2026</div>
       <h3>Digital Corporate Culture Management System</h3>
 
       <div class="p-block">
         <div class="p-label">The Project</div>
-        <div class="p-text">Developed a web-based corporate culture management system for PT Pegadaian (Django), used to track employee participation and engagement.</div>
+        <div class="p-text">A web-based platform for PT Pegadaian to manage corporate culture programs and track employee participation and engagement — events, news, attendance, and feedback in one place.</div>
       </div>
       <div class="p-block">
         <div class="p-label">Role</div>
-        <div class="p-text">Developer / Capstone Team</div>
+        <div class="p-text">Developer, Capstone Team (AI chatbot, NLP &amp; sentiment analysis, backend)</div>
       </div>
       <div class="p-block">
         <div class="p-label">Key Contribution</div>
         <ul class="p-list">
-          <li>Built "Digi", an AI chatbot powered by Groq LLM (Llama 3.3-70B) with direct database context injection and sentiment analysis for feedback collection.</li>
-          <li>Developed the Django-based management platform.</li>
-          <li>Implemented the admin forgot-password module.</li>
-            <li>Performed functional testing across system features and end-to-end business flows to ensure the system operated according to defined requirements.</li>
-            <li>Validated system behavior and user workflows across different functions before final submisson.</li>
-          <li>Successfully defended the capstone project at the final examination (August 2026) and completed all requested revisions.</li>
+          <li><strong>Sentiment analysis:</strong> built an NLP module that classifies event feedback as positive, negative, or neutral and shows the results to admins in an analysis view. Achieved <strong>85.4% accuracy and 0.83 macro F1</strong> on 48 manually labeled samples.</li>
+          <li><strong>"Digi" chatbot:</strong> built an LLM chatbot (Groq, Llama 3.3 70B) guided by a system prompt and injected with live database context, so it answers employee questions about events and programs.</li>
+          <li><strong>Recommendation engine:</strong> personalizes event and content suggestions for each employee.</li>
+          <li><strong>Backend:</strong> developed Django features including the admin forgot-password module, admin-created employee accounts, and automatic event status updates.</li>
+          <li><strong>Testing &amp; deployment:</strong> ran functional testing across features and end-to-end business flows, and deployed the system with Docker and PostgreSQL.</li>
+          <li>Defended the project at the final examination (August 2026) and completed all requested revisions.</li>
         </ul>
+      </div>
+      <div class="p-block">
+        <div class="p-label">Result</div>
+        <div class="p-text">A working platform combining analytics, NLP, and an LLM assistant, giving PT Pegadaian's admins a clearer view of employee engagement and feedback sentiment.</div>
       </div>
 
       <div class="project-tech">
-        <span class="tech-pill">Python</span><span class="tech-pill">Django</span><span class="tech-pill">PostgreSQL</span><span class="tech-pill">Machine Learning</span><span class="tech-pill">JavaScript</span>
+        <span class="tech-pill">Python</span><span class="tech-pill">Django</span><span class="tech-pill">PostgreSQL</span><span class="tech-pill">NLP</span><span class="tech-pill">Sentiment Analysis</span><span class="tech-pill">Groq LLM</span><span class="tech-pill">JavaScript</span><span class="tech-pill">Docker</span>
       </div>
       <a href="https://capstone-rli6.vercel.app/" class="project-link">View Case Study ↗</a>
     </div>
@@ -659,7 +682,7 @@
     <div class="project-visual has-shot">
       <!-- 📸 PHOTO SPOT 3: screenshot of the predictive analytics dashboard -->
       <div class="photo-flag">📷 Add a screenshot of the Student Predictive Analytics dashboard here (landscape, e.g. 1280×800)</div>
-      <img class="shot" src="predict.png" alt="Student Predictive Analytics screenshot">
+      <img class="shot" src="predict.png" alt="Student Intervention Prediction System screenshot">
       <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
         <rect width="400" height="300" fill="#111C2D"/>
         <g stroke="#1D4ED8" stroke-width="0.4" opacity="0.4">
@@ -688,24 +711,28 @@
     </div>
     <div class="project-content">
       <div class="project-index">Project 02</div>
-      <div class="project-org">Final Project — Data Science · Programmer · May 2025</div>
-      <h3>Student Predictive Analytics</h3>
+      <div class="project-org">Data Science Final Project · Programmer · May 2025</div>
+      <h3>Student Intervention Prediction System</h3>
 
       <div class="p-block">
         <div class="p-label">The Problem</div>
-        <div class="p-text">Identify students who may require academic intervention.</div>
+        <div class="p-text">Lecturers and advisors need to spot students at academic risk early, before poor performance becomes failure.</div>
       </div>
       <div class="p-block">
         <div class="p-label">The Solution</div>
-        <div class="p-text">A web-based predictive analytics system using Random Forest combined with student engagement analysis.</div>
+        <div class="p-text">A web-based predictive analytics system that uses Random Forest to flag students who need academic intervention, combined with engagement analysis and clustering of student groups.</div>
+      </div>
+      <div class="p-block">
+        <div class="p-label">Role</div>
+        <div class="p-text">Programmer</div>
       </div>
       <div class="p-block">
         <div class="p-label">Key Contribution</div>
         <ul class="p-list">
-          <li>Implemented Random Forest prediction.</li>
-          <li>Integrated PostgreSQL with Django.</li>
-          <li>Applied K-Means clustering.</li>
-          <li>Created interactive performance visualizations.</li>
+          <li>Built the Random Forest model that predicts which students need intervention.</li>
+          <li>Integrated a PostgreSQL database with a Django interface to store and analyze student data.</li>
+          <li>Applied K-Means clustering to group students by engagement patterns.</li>
+          <li>Created interactive visualizations of performance trends for users to explore.</li>
         </ul>
       </div>
 
@@ -723,7 +750,7 @@
     <div class="project-visual has-shot">
       <!-- 📸 PHOTO SPOT 4: screenshot of the recommendation engine UI -->
       <div class="photo-flag">📷 Add a screenshot of the Concentration Recommendation Engine here (landscape, e.g. 1280×800)</div>
-      <img class="shot" src="concentration.png" alt="Student Recommendation Concentration screenshot">
+      <img class="shot" src="concentration.png" alt="Student Concentration Recommendation System screenshot">
       <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
         <rect width="400" height="300" fill="#111C2D"/>
         <text x="24" y="40" fill="#EAF1FF" font-family="Inter,sans-serif" font-size="10" opacity="0.75">Concentration Recommendation Engine</text>
@@ -746,12 +773,16 @@
     </div>
     <div class="project-content">
       <div class="project-index">Project 03</div>
-      <div class="project-org">Project Manager · Jun – Aug 2025</div>
-      <h3>Student Recommendation Concentration</h3>
+      <div class="project-org">Team Project · Project Manager · Jun – Aug 2025</div>
+      <h3>Student Concentration Recommendation System</h3>
 
       <div class="p-block">
-        <div class="p-label">The Project</div>
-        <div class="p-text">A machine learning recommendation engine designed to support students in selecting their academic concentration.</div>
+        <div class="p-label">The Problem</div>
+        <div class="p-text">Students often choose an academic concentration without a clear picture of where their interests and strengths fit best.</div>
+      </div>
+      <div class="p-block">
+        <div class="p-label">The Solution</div>
+        <div class="p-text">A machine learning recommendation engine that suggests academic concentrations based on each student's interests and GPA.</div>
       </div>
       <div class="p-block">
         <div class="p-label">Role</div>
@@ -760,10 +791,10 @@
       <div class="p-block">
         <div class="p-label">Key Contribution</div>
         <ul class="p-list">
-          <li>Led a cross-functional development team.</li>
-          <li>Managed task allocation and development lifecycle.</li>
-          <li>Coordinated system testing and authentication integration.</li>
-          <li>Achieved 100% reliability based on conducted system testing.</li>
+          <li>Led a cross-functional team through the full development lifecycle.</li>
+          <li>Managed task allocation, timelines, and progress across team members.</li>
+          <li>Coordinated system testing and the authentication module integration.</li>
+          <li>All planned test cases passed during system testing.</li>
         </ul>
       </div>
 
@@ -773,9 +804,8 @@
       <a href="https://github.com/indri345/student-concentration-recommendation" class="project-link">View Case Study ↗</a>
     </div>
   </div>
-</section>
 
- <!-- PROJECT 04 : content left, visual right (7/5) -->
+  <!-- PROJECT 04 : content left, visual right (7/5) -->
   <div class="project reverse reveal project-04">
     <div class="laptop-frame">
       <div class="laptop-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">puma-is.app</span></div>
@@ -799,8 +829,8 @@
     </div>
     <div class="project-content">
       <div class="project-index">Project 04</div>
-      <div class="project-org">Information Systems Student Organization · Developer</div>
-      <h3>Puma Information System Application</h3>
+      <div class="project-org">PUMA IS · Information Systems Student Organization · Mobile Developer</div>
+      <h3>PUMA Information System Mobile App</h3>
  
       <div class="p-block">
         <div class="p-label">The Project</div>
@@ -808,12 +838,12 @@
       </div>
       <div class="p-block">
         <div class="p-label">Role</div>
-        <div class="p-text">Developer / Programmer</div>
+        <div class="p-text">Mobile Developer</div>
       </div>
       <div class="p-block">
         <div class="p-label">Key Contribution</div>
         <ul class="p-list">
-          <li>Developed the mobile application using Flutter and Dart.</li>
+          <li>Developed the mobile application with Flutter and Dart.</li>
           <li>Built the event browsing feature, allowing end-users to explore a variety of events and view detailed information about each one.</li>
           <li>Implemented a voting feature, enabling end-users to participate in voting sessions for decisions or competitions hosted within the platform.</li>
         </ul>
@@ -836,12 +866,14 @@
 
   <div class="skills-grid reveal">
     <div class="skill-group">
-      <div class="g-label">Programming</div>
+      <div class="g-label">Languages &amp; Databases</div>
       <div class="skill-items">
         <div class="skill-item">Python</div>
+        <div class="skill-item">SQL — PostgreSQL, MySQL</div>
+        <div class="skill-item">JavaScript</div>
         <div class="skill-item">PHP</div>
         <div class="skill-item">Java</div>
-        <div class="skill-item">JavaScript</div>
+        <div class="skill-item">Dart</div>
       </div>
     </div>
     <div class="skill-group">
@@ -850,26 +882,31 @@
         <div class="skill-item">Pandas</div>
         <div class="skill-item">NumPy</div>
         <div class="skill-item">Scikit-learn</div>
-        <div class="skill-item">Power BI</div>
-        <div class="skill-item">Excel</div>
-        <div class="skill-item">Looker Studio</div>
+        <div class="skill-item">Random Forest</div>
+        <div class="skill-item">K-Means Clustering</div>
+        <div class="skill-item">NLP — Sentiment Analysis</div>
+        <div class="skill-item">Recommendation Systems</div>
+        <div class="skill-item">LLM Integration (Groq)</div>
       </div>
     </div>
     <div class="skill-group">
-      <div class="g-label">Database</div>
+      <div class="g-label">BI &amp; Reporting</div>
       <div class="skill-items">
-        <div class="skill-item">PostgreSQL</div>
-        <div class="skill-item">MySQL</div>
+        <div class="skill-item">Power BI</div>
+        <div class="skill-item">Looker Studio</div>
+        <div class="skill-item">Excel</div>
+        <div class="skill-item">Data Validation</div>
       </div>
     </div>
     <div class="skill-group">
-      <div class="g-label">Development &amp; Tools</div>
+      <div class="g-label">Frameworks &amp; Tools</div>
       <div class="skill-items">
         <div class="skill-item">Django</div>
+        <div class="skill-item">Flutter</div>
         <div class="skill-item">Jupyter Notebook</div>
         <div class="skill-item">pgAdmin</div>
-        <div class="skill-item">VS Code</div>
-        <div class="skill-item">XAMPP</div>
+        <div class="skill-item">Docker</div>
+        <div class="skill-item">VS Code · XAMPP</div>
       </div>
     </div>
     <div class="skill-group">
@@ -905,10 +942,10 @@
       <!-- 📸 optional: replace this div with an <img> of the certificate/badge thumbnail -->
       <div class="cert-thumb" title="Add certificate thumbnail image">🎓</div>
       <div>
-        <div class="cert-name">Digital Classroom: Practical Data Science</div>
+        <div class="cert-name">Digital Classroom: Practical Data Science with Amazon SageMaker</div>
         <div class="cert-issuer">Amazon Web Services</div>
       </div>
-      <a href="C:\Users\Acer\OneDrive\Documents\indri\portofolio\Digital Classroom - Practical Data Science with Amazon SageMaker.pdf" class="cert-view">View Certificate ↗</a>
+      <a href="./Digital%20Classroom%20-%20Practical%20Data%20Science%20with%20Amazon%20SageMaker.pdf" target="_blank" rel="noopener" class="cert-view">View Certificate ↗</a>
     </div>
     <div class="cert-item">
       <div class="cert-num">02</div>
@@ -917,7 +954,7 @@
         <div class="cert-name">Machine Learning</div>
         <div class="cert-issuer">Amazon Web Services</div>
       </div>
-      <a href="C:\Users\Acer\OneDrive\Documents\indri\portofolio\Machine Learning Essential Training.pdf" class="cert-view">View Certificate ↗</a>
+      <a href="./Machine%20Learning%20Essential%20Training.pdf" target="_blank" rel="noopener" class="cert-view">View Certificate ↗</a>
     </div>
   </div>
 </section>
@@ -931,7 +968,7 @@
     </div>
     <div class="reveal">
       <p class="contact-statement">Let's build something meaningful with data.</p>
-      <p class="contact-sub">I'm open to opportunities in Data Science, Data Analytics, Business Intelligence, Information Systems, and related technology roles.</p>
+      <p class="contact-sub">I'm looking for a Data Analyst or Data Scientist role, and I'm also open to Business Intelligence, Business Analyst, and Information Systems opportunities.</p>
       <a href="mailto:indrilarisma92@gmail.com" class="contact-email">indrilarisma92@gmail.com</a>
       <div class="contact-links">
         <a href="https://wa.me/628568149159" target="_blank" rel="noopener">WhatsApp ↗</a>
@@ -981,6 +1018,7 @@
   sections.forEach(s => navObs.observe(s));
 
   document.querySelectorAll('img').forEach(img => {
+    if (img.complete && img.naturalWidth === 0) setTimeout(() => img.dispatchEvent(new Event('error')), 0);
     img.addEventListener('error', () => {
       const parent = img.closest('.hero-visual, .project-visual');
       if(parent) parent.classList.add('photo-missing');
